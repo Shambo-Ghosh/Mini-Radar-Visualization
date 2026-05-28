@@ -1,0 +1,15 @@
+# Assets Directory - Wiring Diagram & Media Placeholder
+
+This folder is designed to store graphical assets, including breadboard wiring layouts, schematic diagrams, and photos of the assembled hardware.
+
+## Recommended Visual Assets to Add:
+1. **`wiring_diagram.png` (or `.jpg`):** A breadboard view exported from [Fritzing](https://fritzing.org/) or [Tinkercad Circuits](https://www.tinkercad.com/circuits) showing the physical wiring described in [docs/circuit_diagram_description.md](../docs/circuit_diagram_description.md).
+2. **`schematic.png`:** A standard engineering schematic showing the resistor network, power traces, and logic pathways.
+3. **`demo_preview.gif`:** A recorded GIF showing the real-time sweeping radar beam running inside the Processing IDE visualization app, which can be linked directly in the main README.md.
+
+---
+
+## How to Export & Link in Markdown:
+1. Save your diagram files directly in this `/assets/` folder.
+2. Link the asset in the main `README.md` using the standard syntax:
+   `![Mini Radar Wiring Diagram](assets/wiring_diagram.png)`
