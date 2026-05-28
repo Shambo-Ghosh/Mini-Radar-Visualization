@@ -3,7 +3,6 @@
 [![Platform: ESP32](https://img.shields.io/badge/Platform-ESP32-blue.svg?logo=espressif&style=flat-square)](https://www.espressif.com/)
 [![Firmware: Arduino C++](https://img.shields.io/badge/Firmware-Arduino%20C%2B%2B-00979D.svg?logo=arduino&style=flat-square)](https://www.arduino.cc/)
 [![Frontend: Processing Java](https://img.shields.io/badge/Frontend-Processing%20Java-0F2B46.svg?logo=processing&style=flat-square)](https://processing.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Build: Success](https://img.shields.io/badge/Build-Passing-brightgreen.svg?style=flat-square)](#)
 
 A real-time, micro-controller-driven radar scanning system that uses an **ESP32 DevKit V1**, an **HC-SR04 Ultrasonic Sensor**, and an **SG90 Servo Motor** to detect spatial obstacles. The physical sensor sweeps across a $15^\circ$ to $165^\circ$ field of view, sending high-speed telemetry over Serial to a custom-designed, retro-sci-fi GUI running inside the **Processing IDE** that renders scanning arcs, sweeping beams, and dynamic threat indicators.
@@ -159,8 +158,7 @@ Here are several ways this repository can be expanded or customized for more adv
 
 ---
 
-## 📄 License & Attribution
+## 👤 Author & Attribution
 
-This project is open-source and available under the terms of the [MIT License](LICENSE).
 Created and maintained by **Shambo Ghosh** (Release Date: 20th May 2026).
 *Feel free to star ⭐️ the repository if you found this project helpful!*
